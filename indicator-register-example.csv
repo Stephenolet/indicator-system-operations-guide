@@ -1,0 +1,15 @@
+code,sector,sector_code,label,type,groups,pwd_recorded,counts_towards_people_reached
+CBP-01,Community-based protection,cbp,Individuals with protection concerns identified,headcount,women;girls;men;boys,yes,yes
+CBP-02,Community-based protection,cbp,People referred to specialised services,headcount,women;girls;men;boys,yes,yes
+CBP-03,Community-based protection,cbp,People receiving legal assistance,headcount,women;girls;men;boys,yes,yes
+CBP-04,Community-based protection,cbp,Protection monitoring missions held,count,,no,no
+GBV-01,Gender-based violence,gbv,Women and girls attending safe space activities,headcount,women;girls,yes,yes
+GBV-02,Gender-based violence,gbv,Survivors receiving case management,headcount,women;girls,yes,yes
+GBV-03,Gender-based violence,gbv,People reached with risk-mitigation sessions,headcount,women;girls;men;boys,yes,yes
+GBV-04,Gender-based violence,gbv,Safe spaces running,count,,no,no
+CP-01,Child protection,cp,Children in case management,headcount,girls;boys,yes,yes
+CP-02,Child protection,cp,Caregivers in parenting sessions,headcount,women;men,yes,yes
+CP-03,Child protection,cp,Child-friendly space sessions held,count,,no,no
+SNF-01,Shelter and non-food items,snf,People receiving shelter kits,headcount,women;men,yes,yes
+SNF-02,Shelter and non-food items,snf,People receiving non-food item kits,headcount,women;men,yes,yes
+SNF-03,Shelter and non-food items,snf,Emergency shelters built,count,,no,no

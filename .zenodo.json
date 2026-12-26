@@ -1,0 +1,21 @@
+{
+  "upload_type": "other",
+  "title": "Indicator Reporting System Operations Guide",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Generic operating documentation for a weekly indicator reporting system with supervisor approval: system overview, user guides for each role, administrator standard operating procedures (including account closure and access review), a data protection and safeguarding note on small-number disclosure in protection data, aggregation rules separating contacts from unique people, and a regression checklist. All sites, sectors and indicators are fictional.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "monitoring and evaluation",
+    "indicator reporting",
+    "standard operating procedure",
+    "data protection",
+    "humanitarian information management"
+  ]
+}
