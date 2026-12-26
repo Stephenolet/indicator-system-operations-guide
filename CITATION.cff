@@ -5,6 +5,7 @@ type: software
 version: 0.1.0
 date-released: 2026-12-26
 license: MIT
+doi: 10.5281/zenodo.25657937
 repository-code: "https://github.com/Stephenolet/indicator-system-operations-guide"
 authors:
   - family-names: Olet
